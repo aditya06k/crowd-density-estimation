@@ -336,7 +336,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For questions, issues, or contributions:
-- 📧 Email: your.email@domain.com
+- 📧 Email: 
 - 🐛 Issues: [GitHub Issues](https://github.com/your-repo/issues)
 - 💬 Discussions: [GitHub Discussions](https://github.com/your-repo/discussions)
 
