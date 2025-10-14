@@ -1,0 +1,22 @@
+from PIL import Image, ImageOps, ImageFilter, ImageEnhance
+import numpy as np
+from pathlib import Path
+
+def prepare_image(path: str, size=(224,224)):
+    img = Image.open(path).convert('RGB')
+    img = ImageOps.exif_transpose(img)
+    img = img.resize(size)
+    arr = np.array(img)
+    return arr
+
+def save_heatmap_dummy(image_array, out_dir: Path, basename: str):
+    # create a simple visualization by blurring and tinting the original
+    from PIL import Image
+    img = Image.fromarray(image_array.astype('uint8'), 'RGB')
+    heat = img.convert('L').filter(ImageFilter.GaussianBlur(radius=10))
+    heat = ImageEnhance.Brightness(heat).enhance(1.5)
+    heat = heat.convert('RGB')
+    out_name = f"heat_{basename}.png"
+    out_path = out_dir / out_name
+    heat.save(out_path)
+    return out_name

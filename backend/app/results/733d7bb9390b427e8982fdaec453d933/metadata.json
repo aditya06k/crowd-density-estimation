@@ -1,0 +1,34 @@
+{
+  "request_id": "733d7bb9390b427e8982fdaec453d933",
+  "timestamp": 1760477208,
+  "model_used": "csrnet",
+  "model_info": {
+    "architecture": "SimpleCrowdNet",
+    "description": "SimpleCrowdNet trained on ShanghaiTech Part A",
+    "loaded": true,
+    "status": "ready"
+  },
+  "processing_time": {
+    "inference_time": 0.4292006492614746,
+    "total_time": 4.325078248977661
+  },
+  "results": {
+    "total_count": 0,
+    "max_density": 0.0,
+    "mean_density": 0.0,
+    "density_std": 0.0,
+    "num_hotspots": 786432
+  },
+  "files": {
+    "original_image": "/uploads/1760477208_733d7bb9390b427e8982fdaec453d933_IMG_9.jpg",
+    "heatmap": "/results/733d7bb9390b427e8982fdaec453d933/heatmap_csrnet_1760477208.png",
+    "density_map": "/results/733d7bb9390b427e8982fdaec453d933/density_csrnet_1760477208.npy"
+  },
+  "parameters": {
+    "colormap": "jet",
+    "alpha": 0.6,
+    "show_contours": true,
+    "show_statistics": true,
+    "enhance_quality": true
+  }
+}

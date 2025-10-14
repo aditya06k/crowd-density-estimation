@@ -1,0 +1,34 @@
+{
+  "request_id": "7538f4c93afa402d8304a029541a7fce",
+  "timestamp": 1760476490,
+  "model_used": "self-onn-hybrid",
+  "model_info": {
+    "architecture": "SelfONN",
+    "description": "Self-ONN trained on ShanghaiTech Part B",
+    "loaded": true,
+    "status": "ready"
+  },
+  "processing_time": {
+    "inference_time": 0.7438352108001709,
+    "total_time": 4.5020997524261475
+  },
+  "results": {
+    "total_count": 0,
+    "max_density": 0.0,
+    "mean_density": 0.0,
+    "density_std": 0.0,
+    "num_hotspots": 700416
+  },
+  "files": {
+    "original_image": "/uploads/1760476490_7538f4c93afa402d8304a029541a7fce_IMG_2.jpg",
+    "heatmap": "/results/7538f4c93afa402d8304a029541a7fce/heatmap_self-onn-hybrid_1760476490.png",
+    "density_map": "/results/7538f4c93afa402d8304a029541a7fce/density_self-onn-hybrid_1760476490.npy"
+  },
+  "parameters": {
+    "colormap": "jet",
+    "alpha": 0.6,
+    "show_contours": true,
+    "show_statistics": true,
+    "enhance_quality": true
+  }
+}
